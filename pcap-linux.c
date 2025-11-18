@@ -83,7 +83,6 @@
 #include <limits.h>
 #include <endian.h>
 #include <sys/stat.h>
-#include <sys/poll.h>
 #include <sys/socket.h>
 #include <sys/ioctl.h>
 #include <sys/utsname.h>
